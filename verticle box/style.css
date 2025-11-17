@@ -1,0 +1,31 @@
+body {
+  background: #f7f7f7;
+}
+
+.container {
+  width: 120px;
+  margin: 50px auto;
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+  border: 2px solid #222;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.vbox {
+  width: 100px;
+  height: 60px;
+  margin-bottom: 10px;
+  border: 2px solid #2196F3;
+  border-radius: 4px;
+  padding: 10px;
+  background: #e3f2fd;
+  text-align: center;
+  font-weight: bold;
+  line-height: 40px;
+}
+
+.vbox:last-child {
+  margin-bottom: 0;
+}
